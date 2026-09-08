@@ -1,16 +1,72 @@
-## Hi there 👋
+# 👋 Hello World! I'm Chetra
 
-<!--
-**chetraemm-del/chetraemm-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Full-Stack Developer | Web & Mobile Developer
 
-Here are some ideas to get you started:
+I'm an IT student and developer who enjoys building modern, practical
+web and mobile applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on my own projects
+- 🌱 Currently learning Next.js, TypeScript, Java & Spring Boot
+- 💻 Interested in Full-Stack Web & Mobile Development
+- 🚀 Always learning, building, and improving
+- 🎯 Goal: Become a professional software developer
+
+---
+
+## 🛠️ Tech Stack
+
+### 🌐 Frontend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nextjs,ts" />
+</p>
+
+### ⚙️ Backend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring" />
+</p>
+
+### 🗄️ Database
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### 📱 Mobile
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=reactnative" />
+</p>
+
+### 🔧 Tools & Other Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel" />
+</p>
+
+---
+
+## 🚀 What I Can Build
+
+- 🌐 Responsive Web Applications
+- 🔐 Authentication & Authorization
+- 🔌 REST APIs
+- 🗄️ Database-driven Applications
+- 📱 Cross-platform Mobile Applications
+- ⚡ Full-Stack Applications
+- ☁️ Deployed Web Applications
+
+---
+
+## 📚 Currently Learning
+
+`text
+Next.js
+TypeScript
+Java
+Spring Boot
+React Native
+System Design
+Clean Code
+Software Architecture
