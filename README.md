@@ -1,3 +1,4 @@
+
 #  Hello, I'm Chetra
 
 ### 💻 Full-Stack Web Developer
@@ -15,23 +16,27 @@ I'm an Information Technology student and developer who enjoys building modern, 
 
 ### 🌐 Frontend
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,nextjs,ts](https://skillicons.dev/icons?i=html,css,js,react,tailwind,nextjs,ts)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nextjs,ts" />
+</p>
 
 ### ⚙️ Backend
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=nodejs,express,java,spring](https://skillicons.dev/icons?i=nodejs,express,java,spring)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring" />
+</p>
 
 ### 🗄️ Database
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
 
 ### 🔧 Tools & Other Technologies
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,vercel](https://skillicons.dev/icons?i=git,github,vscode,docker,vercel)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel" />
+</p>
 
 ---
 
@@ -45,4 +50,3 @@ I'm an Information Technology student and developer who enjoys building modern, 
 - ☁️ Deployed Web Applications
 
 ---
-
