@@ -17,28 +17,26 @@ I'm an Information Technology student and developer who enjoys building modern, 
 ### 🌐 Frontend
 
 <p align="left">
-  <img width="230" src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nextjs,ts" />
+  <img height="48" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend Tech Stack" />
 </p>
 
 ### ⚙️ Backend
 
 <p align="left">
-  <img width="210"  alt="image" src="https://github.com/user-attachments/assets/b28c5382-39a0-41c4-8711-5af99b704ab1" />
-
+  <img height="48" src="https://skillicons.dev/icons?i=nodejs,express,python" alt="Backend Tech Stack" />
 </p>
 
 ### 🗄️ Database
 
 <p align="left">
-  <img  src="https://skillicons.dev/icons?i=mongodb,mysql" />
+  <img height="48" src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Database Tech Stack" />
 </p>
 
 ### 🔧 Tools & Other Technologies
 
 <p align="left">
-  <img width="230" src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel" />
+  <img height="48" src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel" alt="Tools & Technologies" />
 </p>
-
 ---
 
 ## 🚀 What I Can Build
