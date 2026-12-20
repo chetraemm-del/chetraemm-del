@@ -23,7 +23,7 @@ I'm an Information Technology student and developer who enjoys building modern, 
 ### ⚙️ Backend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java,springboot" />
 </p>
 
 ### 🗄️ Database
