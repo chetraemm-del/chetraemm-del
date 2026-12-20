@@ -23,7 +23,7 @@ I'm an Information Technology student and developer who enjoys building modern, 
 ### ⚙️ Backend
 
 <p align="left">
-  <img width="204" height="512" alt="image" src="https://github.com/user-attachments/assets/b28c5382-39a0-41c4-8711-5af99b704ab1" />
+  <img width="204"  alt="image" src="https://github.com/user-attachments/assets/b28c5382-39a0-41c4-8711-5af99b704ab1" />
 
 </p>
 
