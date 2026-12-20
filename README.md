@@ -23,14 +23,14 @@ I'm an Information Technology student and developer who enjoys building modern, 
 ### ⚙️ Backend
 
 <p align="left">
-  <img width="230"  alt="image" src="https://github.com/user-attachments/assets/b28c5382-39a0-41c4-8711-5af99b704ab1" />
+  <img width="210"  alt="image" src="https://github.com/user-attachments/assets/b28c5382-39a0-41c4-8711-5af99b704ab1" />
 
 </p>
 
 ### 🗄️ Database
 
 <p align="left">
-  <img width="230" src="https://skillicons.dev/icons?i=mongodb,mysql" />
+  <img  src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
 ### 🔧 Tools & Other Technologies
