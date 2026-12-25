@@ -45,20 +45,6 @@ I’m an IT student focused on building practical web applications. I enjoy work
 
 ---
 
-## Featured Projects
-
-| Project | Description |
-|:--|:--|
-| [BookHub POS](https://github.com/chetraemm-del/bookhub-pos-system) | Point-of-sale system for a bookstore. |
-| [Library Management System](https://github.com/chetraemm-del/Library-Management-System) | Manage books, members, and borrowing records. |
-| [Personal Portfolio](https://github.com/chetraemm-del/chetra-portfolio) | Personal portfolio and development journey. |
-| [Personal Expense Tracker](https://github.com/chetraemm-del/personal-expense-tracker) | Track and manage expenses with Java. |
-| [TaskFlow](https://github.com/chetraemm-del/taskflow-javascript) | JavaScript task-management project. |
-
-[View all repositories →](https://github.com/chetraemm-del?tab=repositories)
-
----
-
 ## GitHub Activity
 
 <div align="center">
