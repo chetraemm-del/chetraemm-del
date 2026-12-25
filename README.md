@@ -4,10 +4,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Hey%2C+I'm+Chetra;Full-stack+Developer;IT+Student+at+RUPP)](https://git.io/typing-svg)
 
-**Full-stack Developer · IT Student at RUPP**
-
-[Portfolio](https://chetra-portfolio.vercel.app/) · [Repositories](https://github.com/chetraemm-del?tab=repositories)
-
 </div>
 
 ---
