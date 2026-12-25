@@ -12,8 +12,6 @@
 
 I’m an IT student focused on building practical web applications. I enjoy working across the frontend, backend, and database layers, while steadily expanding into mobile development and AI.
 
-Currently focused on becoming a stronger **Full-stack Developer**.
-
 ---
 
 ## Tech Stack
