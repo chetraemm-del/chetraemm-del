@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Chetra
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Hey%2C+I'm+Chetra;Full-stack+Developer;IT+Student+at+RUPP)](https://git.io/typing-svg)
 
 **Full-stack Developer · IT Student at RUPP**
 
@@ -78,7 +78,12 @@ Currently focused on becoming a stronger **Full-stack Developer**.
 
 <div align="center">
 
-[GitHub](https://github.com/chetraemm-del) · [Portfolio](https://chetra-portfolio.vercel.app/)
+<a href="https://github.com/chetraemm-del">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://chetra-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 
 <sub>Always learning. Always building.</sub>
 
