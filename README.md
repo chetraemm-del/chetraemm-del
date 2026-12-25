@@ -1,23 +1,12 @@
-<!-- Profile README for github.com/chetraemm-del -->
+<!-- github.com/chetraemm-del -->
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Hey%2C+I'm+Chetra+%F0%9F%91%8B;Full-Stack+Developer+in+Progress;Building+useful+things%2C+one+commit+at+a+time." alt="Typing introduction" />
+# Chetra
 
-  <p>
-    <b>IT Student @ Royal University of Phnom Penh</b><br/>
-    Full-stack Web Developer · Exploring Mobile & AI
-  </p>
+**Full-stack Developer · IT Student at RUPP**
 
-  <a href="https://github.com/chetraemm-del?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_My_Projects-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/>
-  </a>
-  <a href="https://chetra-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://github.com/chetraemm-del">
-    <img src="https://komarev.com/ghpvc/?username=chetraemm-del&style=for-the-badge&color=blueviolet" alt="Profile views"/>
-  </a>
+[Portfolio](https://chetra-portfolio.vercel.app/) · [Repositories](https://github.com/chetraemm-del?tab=repositories)
 
 </div>
 
@@ -25,72 +14,72 @@
 
 ## whoami
 
-I'm Chetra, an Information Technology student who enjoys turning ideas into practical software.
+I’m an IT student focused on building practical web applications. I enjoy working across the frontend, backend, and database layers, while steadily expanding into mobile development and AI.
 
-I mainly work on **full-stack web applications** — from designing interfaces to building APIs and connecting databases. I'm continuously improving my engineering fundamentals and exploring mobile development and AI.
-
-- 🔭 Currently building and improving full-stack projects.
-- 🌱 Learning more about React, TypeScript, Java, Spring Boot, and software architecture.
-- 🧩 Interested in clean code, problem-solving, and building useful products.
-- 🎯 Goal: grow into a well-rounded **Full-stack, Mobile & AI Engineer**.
+Currently focused on becoming a stronger **Full-stack Developer**.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-<p align="center">
-  <b>Frontend</b><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend skills"/>
-</p>
+**Frontend**
 
-<p align="center">
-  <b>Backend & Databases</b><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,mongodb,mysql" alt="Backend and database skills"/>
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<p align="center">
-  <b>Tools & Workflow</b><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,docker" alt="Tools"/>
-</p>
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [BookHub POS System](https://github.com/chetraemm-del/bookhub-pos-system) | A point-of-sale application for bookshop workflows. | JavaScript · React · Node.js · MongoDB |
-| [Library Management System](https://github.com/chetraemm-del/Library-Management-System) | A system for managing library records and borrowing workflows. | JavaScript · React · Node.js · MongoDB |
-| [Personal Portfolio](https://github.com/chetraemm-del/chetra-portfolio) | My developer portfolio and selected work. | React · Tailwind CSS |
-| [Personal Expense Tracker](https://github.com/chetraemm-del/personal-expense-tracker) | A Java project for recording and managing expenses. | Java · Maven |
-| [TaskFlow](https://github.com/chetraemm-del/taskflow-javascript) | A JavaScript task-management project focused on core language skills. | JavaScript |
+| Project | Description |
+|:--|:--|
+| [BookHub POS](https://github.com/chetraemm-del/bookhub-pos-system) | Point-of-sale system for a bookstore. |
+| [Library Management System](https://github.com/chetraemm-del/Library-Management-System) | Manage books, members, and borrowing records. |
+| [Personal Portfolio](https://github.com/chetraemm-del/chetra-portfolio) | Personal portfolio and development journey. |
+| [Personal Expense Tracker](https://github.com/chetraemm-del/personal-expense-tracker) | Track and manage expenses with Java. |
+| [TaskFlow](https://github.com/chetraemm-del/taskflow-javascript) | JavaScript task-management project. |
+
+[View all repositories →](https://github.com/chetraemm-del?tab=repositories)
 
 ---
 
-## 📊 GitHub Overview
+## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chetraemm-del&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetraemm-del&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages"/>
-  <br/>
-  <img width="70%" src="https://streak-stats.demolab.com?user=chetraemm-del&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=chetraemm-del&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats"/>
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetraemm-del&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
+
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always happy to connect with developers, learn from others, and collaborate on meaningful projects.
-
 <div align="center">
-  <a href="https://github.com/chetraemm-del">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://chetra-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-</div>
 
-<div align="center">
-  <sub>“Great things are built one step at a time.”</sub>
+[GitHub](https://github.com/chetraemm-del) · [Portfolio](https://chetra-portfolio.vercel.app/)
+
+<sub>Always learning. Always building.</sub>
+
 </div>
